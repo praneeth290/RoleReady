@@ -1,0 +1,826 @@
+Company Name: Apexon [4 years] 
+    
+1. how do you receive raw data?
+2. what are services used in AWS?
+3. What I worked on using Fast API?
+4. difference between fast API and Django?
+5.  What are the services  used for deployment in azure?
+6. In my project  how you developed on fast API and how will you deploy in AWS?
+7.  What is the first step in deploying a project from a GitHub repository?
+8. how to skip certain files while deploying ?
+9. difference between git and git hub?
+10. In git hub explain git hub actions?
+11. what you know about Docker?
+12. how to deploy using Docker?
+13. what will Docker do in deployment?
+14. decorators in python?
+15. swipe out first nonrepeating character in string
+                                                       string = �SWISS�  o/p - �W�
+16. what ae the major services used in AWS?
+17. What is an Exception handling and what are the blocks.
+
+***************************************
+Company Name:O3 TECH [4 years]
+
+1.Reverse a string in Python without using built-in functions like [::-1]. 
+
+2: Create a function that counts the number of vowels in a given string. 
+
+3: Write a list comprehension to generate the squares of numbers 1 to 10. 
+
+4: Check if a number is prime using a loop. 
+
+5: Convert a list of integers 
+
+6: Write a function to flatten a nested list (e.g., [1, [2, [3, 4]]] ? [1, 2, 3, 4]). 
+
+7: Create a decorator to measure the execution time of any function. 
+
+8: Detect and return all duplicate elements in a list. 
+
+9: Parse JSON data from an API and export specific fields to Excel. 
+
+10: Parse JSON data from an API and export specific fields to Excel. 
+
+11: What are Python decorators and how do they work? 
+
+12: Explain the concept of generators and how they differ from lists. 
+
+13: Develop a rule-based engine using Python for processing business logic. 
+
+14 . Reverse a string in Python without using built-in functions like [::-1]. 
+
+15 . Create a function that counts the number of vowels in a given string.
+
+16 . Write a list comprehension to generate the squares of numbers 1 to 10. 
+
+17. Check if a number is prime using a loop. 
+
+18 . Convert a list of integers 
+
+19: Write a function to flatten a nested list (e.g., [1, [2, [3, 4]]] ? [1, 2, 3, 4]). 
+
+20: Detect and return all duplicate elements in a list. 
+
+21: Detect and return all duplicate elements in a list. 
+
+22: Parse JSON data from an API and export specific fields to Excel. 
+
+23: What are Python decorators and how do they work.
+ 
+24: Explain the concept of generators and how they differ from lists.
+25: Develop a rule-based engine using Python for processing business logic. 
+ **********************************************
+
+Company Name : capgemini [4 years]
+
+1. What are the steps to clean the data &what type of data I used .
+2. How we can found  Interesting Patterns in sensor data.
+3. Is there any distribution data in this absorption  data.
+4. How did we detect outliers in the data.
+5. How We Handled Missing Data.
+6. Ways of Finding Missing Values.
+7. how will replace the missing column or missing value data and how we can handle it.
+8. shall we replace with mean median values.
+9. Data Imputation Techniques.
+10. Decorators in Python.
+11. What is GIL in python.
+12. Dictionary vs Set.& Data Structure Used in dictionary and Set.
+13. Generator vs Iterator.
+14.  What is Dependency Injection.
+15.  What are http methods.
+16. What is a Web Socket.
+17.  If I want to run background  tasks using fast API how will you do it.
+18. What is multithreading vs multiprocessing in python.
+19. How will be the authentication implementation in fast API.
+20. app vs project in Django.
+21. What architecture we used in Django.
+22. how we can access Django admin.
+23. What is the command to create a super user in Django.
+24. What are Django Signals &signals types & Django Sessions.
+25. What are Django Shortcuts & functions &how we will implement sessions.
+26. how a client system works in Django.
+27. What is Middleware in Django & how to add middleware in Django.
+28. Async techniques in Python and Fast API.
+29. What is caching and caching techiques.
+30. INT and DECIMAL data types in MySQL.
+31. What is a Foreign Key.
+32. INNER joint, LEFT joint, and FULL joint,OUTER joint in SQL.
+33. DELETE, TRUNCATE, and DROP in SQL.
+34. Pattern program: o/p should be in that pattern?
+             
+**********************************************************
+
+Company Name� Apexon [4 years]
+
+1. How do you apply SOLID principles in a Python-based data service?
+2. How do you handle inheritance and  polymorphism in python ?
+3. Which design patterns do you use in python and in what scenarios ?
+4. Which design pattern fits an SBI bank transaction system?
+5. Is Singleton suitable for a bank transaction system yes /no ?
+6. If every account uses a single resource at a time, does that make it a Singleton?
+7. If one account is accessed by only one transaction at a time, which pattern is it?
+8. If ATM, credit card, and transaction services use one shared resource, which pattern is it?
+9. How do you design a scalable backend service in Python? Example : bank application?
+10. What is Agile and scrum in my project ad I used it in my project?
+11. How do you use Jira on a day-to-day basis?
+12. What tools do you use in your day-to-day work?
+13. What is asynchronous programming in Python and when do you use it?
+14. How do you identify that a problem should be solved using async in Python?
+15. difference between synchronous, asynchronous, threading, and multiprocessing in Python?
+16. Which frameworks  do you use for connecting  API calls?
+17. How would you implement a simple bank transaction using (CRUD operation) in Django?
+18. How do Python data structures impact performance?
+19. How do you write robust and maintainable code in Python?
+20. How do you use PEP 8 in Python?
+21. What is pylint and how do you use it?
+22. What are Git branching strategies?
+23. What is a Pull Request workflow?
+24. How do you resolve merge conflicts in Git?
+25. How do you use pytest for unit testing in Python?
+*****************************************************
+
+Company Name: HCL [4 years]
+
+ 1.suposse we have an employee table there is salary column I want to find out third highest        column  from employee table without using functions.
+2. suppose we have a query that query  performing very slowly then how we can optimize that one.
+3.  Difference between UNION vs UNION ALL.
+4. Difference between ETL vs ELT.
+5. If we have a large CSV file and don�t want the system to crash, how do we handle it using Pandas?
+6. How do you handle API rate limits when fetching data from a REST API?
+7. which library we will use for s3 bucket in python when we  want to store local file in s3 bucket?
+8. list = [23,56,78,54,67] reverse the list without using built in functions ?
+9. logs = [
+    "2024-01-01 10:00:00, user_101, LOGIN",
+    "2024-01-01 10:05:00, user_102, LOGIN",
+    "2024-01-01 10:10:00, user_101, CLICK_BANNER",
+    "2024-01-01 10:12:00, user_101, LOGIN",   # Duplicate action for user_101
+    "2024-01-01 10:15:00, user_102, LOGOUT",
+    "2024-01-01 10:20:00, user_103, LOGIN"
+]
+{
+    "user_101": 2,  # Actions: LOGIN, CLICK_BANNER (LOGIN appears twice but unique count is needed )
+    "user_102": 2,  # Actions: LOGIN, LOGOUT
+    "user_103": 1   # Actions: LOGIN
+}
+
+*****************************************
+Company Name � Hidhradius [ 4 years]
+
+1. what is shallow copy , deep copy?
+2. what is inner object means ?
+3. what is decorator?
+4. using python function reverse a number without using string'?
+5. (
+  (0,2,2, 1, 0)?
+  (2,0,1, 1, 0),
+  (2, 0, 0,1,0),
+  (0,0, 0, 0,1),
+  (1,�1,1,�0,�0)
+   )
+
+if the person plays 5 matches if the value is zero player 1 match 1 score is 0 above data 
+0 means players lost the match
+1 means players won
+2 means players yet to play the match
+
+o/p = (1,1,0,0,1)
+if it is 1 player can chance to win a tournament
+if it is 0 there is no to win the tournament      
+
+write a code using python function that will give me o/p = (1,1,0,0,1)
+**************************************************
+  Company Name:INNOVA SOLUTIONS  [4 years]
+ 
+1.Difference between array and list?
+2.Difference between list and tuple?
+3.What is an Iterator?
+4.What is decorator?
+5.What is generator?
+6.What is self ?
+7.What is inheritance?
+8.Difference authentication and authorization?
+9.What architecture does Django follows?
+10.Explain MVT architecture?
+11.What is serializer?
+12.What is deserializer?
+13.Difference between jwt and oauth?
+14.Any two built in-function in string?
+15.Any two in built function on list?
+CODING:
+Find the longest word in given string?
+Find the first non-repeating character in given string
+
+Company Name:   Modernizeship [4 years]
+
+1.What is our project and explain?
+2.What is your role in your project?
+3.What is previous project?
+
+Company Name :Enfec solutions [4 years]
+
+1.What is your current project and what you have do in this project?
+2. what is authentication?
+3. difference between class and function in python
+4. Different types of attributes in class
+5. types of methods
+6. what is polymoriphm
+7. what is different between method overloading and method overriding
+8. what is middleware?
+9. how can you create a custom middleware
+10. how can you handle the file uploads in Django
+11. how you implement the authentication and permission in Django?
+12. what is different between select_related and prefetch _related?
+13. what is signals?
+14. what is different between serializer and model serializer?
+15. what are viewsets and router in Drf
+16. What is genericapi views?
+17. what are authentication methods support in Django?
+18. how can Custom permissions in DRF?
+19.  what is  Throttling?
+20. how it works pagination?
+21. what are nested serializers and how to handle relationship between models?
+22. what is difference between make migration and migrate?
+23.what is caching mechanism?
+24. use of query sets in Django?
+Coding:
+1.find longest continued sub string aabcd index of l=["abc","abd","ac","abcd","aabcd","bc","aab"]
+2. we have two model classes one is employee and deparment with one for primary relation and foreign for dept and write a orm query to find department wise employees list
+
+  Company Name: Nuacem [4 years]
+
+1. most of your work is selected in Django. So what is an ORM? 
+2. when you can execute Raskirk or is what is the point in using ORM? 
+3. when you develop a group, you will be doing skill command. That's a basic skill command. So like our operations, the platform for our operations. And why do you go with Django ORM when you can directly execute the skill statement? 
+4. So what complex queries did you execute using ORM? 
+5. Can you strike with the data example? 
+6. why are you going with Django ORM? That you cannot directly execute the skill statement?
+7. What is template?
+8. What is MVT architecture? 
+9. In your resume, so under the Optum solutions, the section of respond code is, there is a last line word, not CSV files by trying to get input from postgreSQL database. What is that can explain? What? Once looking to your resume, what is it, explain the last line? Well done CSV files, trying to get input from postgre SQL database. Okay. Can you explain the font? 
+10. So you also mentioned that you have worked experience in DevOps to select Jenkins. So can you explain? You mentioned it in your resume, right? 
+
+
+
+                         
+ Company Name:  Asendion [4years]
+
+1.Different between tuple and dictionary?
+2.How do you remove an item from set?
+3.What is lambda?
+4.What is use case in lambda?
+5.How to read excel file in python?
+6.In that I have one row you have to insert into database and read the file read the date steps to be consider?
+7.What is gil?
+Coding:
+Given a string s , find a length of the longest substring without repeating characters give simple python code?
+Company Name:Deloitte [4 years]
+1. What is virtual environment?
+2. 3 or 4 developers working how you are not ensure developers not interacting
+3. multithreading vs multiprocessing
+4. I have file huge volume of data with millions of data. process this file or read this file which kind
+5. df (Data frames) vs pandas
+6. datatypes of df
+7. list vs dict   and how to do manipulation
+8. read data from external Api
+9. how to establish connection external Api an system
+ 10. Table A has 5 records with id's 1,2,3,4,5 and table B has 3                    records   with id's 1,2,3. How will you extract only 4,5 id records from table A and null's from table B ?
+
+11.How are you using OpenCV in your project ?
+
+    12. Is your project still in development phase or PUC phase ?
+    13.  Are you using microservice architecture in your project and   what are micro services you are using in your project ?
+   14. How are evaluating whether the tensor image quality is good or 
+Not?
+   15. How are you using tensorflow in your project ?
+   16. What does DICOM means ?
+   17. How the images from the PACS server reaches our system and           how the communication happens between them ?
+  18. How to prevent non-ASCII values from entering the database ?
+  19. What are the AWS services you are using in your project and for what purpose ?
+20. What is the AWS cluster size ?
+21.Difference between where and having clause ?
+22.What are self join and right join ?
+23.What is the difference between primary key and unique key ?
+24.Explain about decorators and its usage ?
+25.What are data structures in python, explain ?
+26.Difference between append and extend methods ?
+27.Have you created any endpoints in fast API ?
+28.Do you have experience working with ETL ?
+29.How do you upload huge numbers records to the database ?
+30.What is pre-processing and what are the pre-processing steps you do ?
+31.Create a class with 2 methods one method to load the dataframe that takes dictionary object as an argument and second one should get the image path as an argument and load the image in that path.
+32.Imagine you have been provided with non integer indexes, how will slice the dataframe with non integer values ?
+33.What are the AWS services used in your project ?
+34. Personal achievements
+35. Challenging work done professionally
+36. Consider you need to undo and redo feature in your application how do you do it
+37. How do you migrate the database in case there are any major changes in database
+38. What is middleware depthhhhh
+39. Middleware for authentication or authorisation and why authorisation in middleware
+40. What is authorisation
+41. Difference between SQL and noSql databases
+42. How do you solve SQL ingestion
+43. What is SSO and how can we implement
+44. How can we authenticate if not using SSO
+45. Where we will store the API keys and jwt tokens
+46. What is difference between API key based access and jwt based access to access the API end points
+47.what is mutable vs immutable?
+48.write a decorator code?
+49.what is the time complexity
+
+*****************************8
+  Company Name:  NINELEAPS [4 years]
+Round-1
+1. What is key principles of rest framework on Django?
+2. How do you handle user authentication in Django?
+3. python code for csv file, filter those status column is active, check the columns status is active or not, if active continue to new columns, by using pandas or any python packages provide script
+4. where u to design a data model for ecommerce platform with customers., ordres, and product the table structure and relation 
+5. python code to generate fibonacci series:
+6. python code to generate fibonacci series with same logic using recursive
+7. In python find string is palindrome for multiple solutions
+
+Round-2
+1. What are restful api?
+2. What is microservices?
+3. What is advantages and disadvantages using microservices
+4. We are trying to build e-commerce plateform check flipcark or amazon service
+
+
+Company Name:IBM [4 years]
+
+1.What is decorator?
+2.What is generator?
+3.What is monkey patching?
+4.Difference between list& tuple?
+5.Difference b/w shallow copy and deep copy?
+6.How to find which is shallow copy?
+7.What is signal?
+8.What is  middleware? 
+9.Which type of middleware you use ?
+10.Convert number into roman number?
+
+
+Find substring sequence character
+a=�swonxyzrtbcd�
+o/p: [�xyz�, �bcd�]
+Using list comprehension a=[1,2,3,4,10,11,13] o/p: [2,4,4,6,12,12,14]
+a=[1,2,3,4,5]
+b=a
+b[3]=10
+Print(a,b)
+
+*************************************
+Company Name:Indium [4 years]
+
+1.Difference between multi threading and multiprocessing
+2.What is decorators and example of decorator and when we use django application?
+3.What are generators and iterators and when we use generators and iterators
+4.What is metaclass
+5.Your python code which is in production is displaying a memory error so what all by to be the possible reasons and how you could you acknowledge and crt it what are the possible reason of memory error in python
+6.Explain how does memory works garbage collection
+7.Difference between asynchronous synchronous programming
+ Explain difference between fastapi,flask and django
+8.What is the model view controller mvc pattern in django?
+9.What are middlewaren in django could plz explain types of middlewares?
+coding
+1.Write a Django view to handle both GET and POST requests for a contact form
+2.Write a SQL query to find the top 5 customers based on their total spending, including their name and total amount spent. (Assume Customers and Orders tables).
+
+***************************************
+Company Name:Evoke Technologies [4 years]
+
+1.Difference between list and dictionary
+2.Why immutable?
+3.Difference between dictionary and set
+4.Empty curly braces is a dictionary?
+5.Now name is there and age is there ? salary does not exist .now you fetch the salary key. If it is there, it should need to fetech. If it is not there, right, so you need to create in that particular dictionary without showing any error?
+6.What are the methods in dictionary?
+7.Setdefault in dict?
+8.What is string?
+9.Write a code using string take any string s=�Vijitha� make this into a  ascending order And without using built- in methods?
+10.Without swapping we can do that?
+11.What is decorators?
+12.I want to create normal method as decorotor?
+Take 1st list name just name and age salary second list contain values
+13.What are function arguments
+Memory management in python
+14.What is lambda functions and write simple code using lambda?
+What is map?
+15.Difference between map and filter?
+16.Difference between static method and class method?
+17.I want write class method , static mthod and reference variable?
+18.What is mvt?
+19.Difference between mvc and mvt?
+20.Difference between selected_related and prefetch_related?
+We have table orm query when data is there value is there if its not I want create one query?
+21.Status code in drf?
+22.What is 301 ?
+23.What is the request and response life cycle when the user click from front end to back end cycle?
+24.What is guvicorn?
+25.What is middleware?
+26.How to create custom middleware?
+27.How do you handle authentication from middleware?
+28.How many authentication in drf?
+29.Why we use csrf?
+30.How to create custom middleware?
+*************************************
+Company Name:CLOUD RAPTOR [4 years]
+
+1.Difference between django and fastapi?
+2.What is SQLalchemy?
+3.What is celery?
+4.What is Django middleware?
+5.What is CAP theorem?
+6.Your Applications consuming high CPU. What steps will you take to reduce it?
+Two threads  need to update the same way? How will you prevent data issues in this system?
+7.I ask to do python reduce function to run every day at 10am, how will you do that?
+8.How do you secure to store your passwords?
+You need to call an external API but fails sometimes, what will you do at that situations?
+9.User inputs in Django with API how will you do that?
+10.You set there is asynchronous? So how should you design it?
+11.How do you compare two compare two json files and find the difference?
+So your Code takes too long to run a loop. How will you optimitize it? What steps will you take to optimize it?
+12.The python function felling  ramdomly for a novel I want to debug it how will you do that? 
+13.How to create the python module? How did you create the imported function?
+***********************************
+Techraq [4 years]
+
+1.What you have faced in backend?
+2.Advance functionalities in developer?
+Middleware?
+3.Migrate command in django?
+4.Routing in django?
+5.Types of routing?
+6.Magic methods?
+7.Oops vs procedural programming language?
+8.Django orm?
+9.Csrf?
+10.Types of database?
+11.Database engine?
+12.Indexing?
+13.Ec2 and s3 usage in AWS?
+14.Signed vs unsigned urls?
+15.Cookies types?
+16.Use of views?
+17.Stored procedures?
+18.Primary vs unique key?
+19.Libraries in python?
+Rest apis vs apis
+Tuple vs dict
+20.Git fetch and git pull?
+***********************************
+Company Name:Accenture [4 years]
+
+1.What is generator?
+2.What is decorator?
+3.Given  the .csv file students.csv with this content
+ school,class,name,date_Of_Birth,height,weight,address
+ s001, V,Alberto Franco,15/05/2002,173,35,street1
+ s002, V,  Gino Mcneill,17/05/2002,192,32,street2
+ s003,VI,   Ryan Parkes,16/02/1999,186,33,street3
+ s001,VI,  Eesha Hinton,25/09/1998,167,30,street1
+ 
+s002, V,  Gino Mcneill,11/05/2002,151,31,street2
+ s004,VI,  David Parkes,15/09/1997,159,32,street4
+ Write the needed code (using Pandas) to read the file and get:
+ The youngest student
+ Groups of students in the same school
+ The student who lives in street1 with highest weight
+4.Give this json
+data = [{ 
+  "_id": { 
+    "$oid": "5968dd23fc13ae04d9000001" 
+  }, 
+  "product_name": "sildenafil citrate", 
+  "supplier": "Wisozk Inc", 
+  "quantity": 261, 
+  "unit_cost": "$10.47" 
+}, { 
+  "_id": { 
+    "$oid": "5968dd23fc13ae04d9000002" 
+  }, 
+  "product_name": "Mountain Juniperus ashei", 
+  "supplier": "Keebler-Hilpert", 
+  "quantity": 292, 
+  "unit_cost": "$8.74" 
+}, { 
+  "_id": { 
+    "$oid": "5968dd23fc13ae04d9000003" 
+  }, 
+  "product_name": "Dextromathorphan HBr", 
+  "supplier": "Schmitt-Weissnat", 
+  "quantity": 211, 
+  "unit_cost": "$20.53" 
+}]  write the code needed to get The id of the product with the highest quantity  
+The product name with the minimum  unit cost   
+
+**********************************
+Aumne AI [4 years]
+
+1.
+1 Data Processing Pipeline Optimization 
+2 Scenario: Real-Time Financial Transactions Processing 
+3 Your company processes real-time financial transactions from various banks and needs to store only valid transactions efficiently. 
+4 You receive data in batches from multiple sources in the following format: 
+5- Example Input: 6- transactions = [ 7 {"id": 101, "amount": 250, "currency": "USD", "status": "valid"}, K 8 9 10 11 {"id": 102, "amount": -50, "currency": "EUR", "status": "invalid"}, {"id": 103, "amount": 100, "currency": "USD", "status": "valid"}, {"id": 104, "amount": 500, "currency": "USD", "status": "valid"}, {"id": 105, "amount": 10, "currency": "GBP", "status": "invalid"}, C 12 ] 13- Task: 
+14. You need to implement a scalable solution that does the following: C 
+15 Filters out invalid transactions (status != 'valid'). 
+16 Aggregates total transaction amount per currency. C 
+17 Handles large-scale real-time transactions efficiently. 
+18 Optimizes memory usage when processing millions of transactions.
+
+2.
+Task: You need to implement a scalable solution that does the following: Filters out invalid transactions (status != 'valid'). Aggregates total transaction amount per currency. Handles large-scale real-time transactions efficiently. Optimizes memory usage when processing millions of transactions you implement these four tasks.
+
+3. If you received 10 million recordsYou have received 10 million in a transaction per minute, okay? So what is that one thing that first breaks in this code?
+
+4. Cause high GC (garbage collection) overhead explain
+
+5. what is theother issues than GC
+
+6. use back process and singlr process in my code
+
+7. how can we parallelize this code with saftery
+
+8. give precize answer for this code explain no code needed
+
+9. def find_duplicates(nums): 
+        result = [] 
+        for i in range(len(nums)): 
+            for j in range(i+1, len(nums)): 
+                if nums[i] == nums[j]: 
+                    L 3 result.append(nums[i]) 
+              
+         return result 
+
+10. explain the time and space complexity
+
+11.   def find_duplicates(nums): 
+         result = [] 
+         for i in range(len(nums)): 
+              for j in range(i+1, len(nums)): 
+                  if nums[i] == nums[j]: 
+                      L 3 result.append(nums[i]) 
+              
+          return result 
+
+12. explain the time and space complexity
+
+13.    explain the key 3 stpes and change in data structures
+
+14. using sorting without usning set
+
+15. what is the time complexity
+
+16. which one is better 
+17. problem state, but in a different way. You like, right? Because he has that much experience and vast knowledge able to do what to do and how to do. And when it comes to your level of experience you might be having some knowledge. But you must also do some design. You must have learned about designers.
+
+18.  Wha t are all the compnents innvolved in designing shortend url Give system design explaination with python as expmple as i am a 3 yeards exp eng addressing 10 Million userss
+
+19. per day 100 millions handle in that case per sec how  
+      (Requests�per�second�(RPS)=24�60�60Total�requests�per�day?)))
+
+20.size of big url and size of smallest url
+
+21.how long to take store url
+
+22.give system design architecture needed lkke min ram and cloud
+
+******************************
+Company Name: TCS [4 years]
+
+1.what is list, tuple, set and dictionary
+2. deep copy and shallow copy
+3.generator . iterator and decorator
+4. write the code to print current date and time using python
+5. want to read a large file line by line
+6. first create a dataframe, read an excel file and extract data from that file and then merge 2 excel files 
+7. can you tell how django works in current project
+8. flask vs django
+9. django project directory structure
+10. models.py purpose
+11.how can i display database data in UI
+12. how can I connect postgresql with python
+
+Company Name: Helix beat [4 years]
+
+Coding:
+1. Given a list of integers:
+# data = [2, 3, 2, 4, 4, 5, 6, 7, -1, -2, -5, 9, 8, 9, 7]
+# Write a program to count the frequency of each number and display the output in the format:
+# number: count
+
+2. Validate IPv4 Address
+# An IPv4 address is valid if:
+# It consists of 4 parts separated by dots (.)
+# Each part is a number between 0 and 255 (inclusive)
+# Each part must be a valid integer (not a letter or symbol)
+3. two  table prod and warehouse table 
+Models using orm?
+query get the number of prod avalible not avlible prod must be come from ware house 
+
+Company Name � fisson labs [4 years]
+
+1. What is request response cycle in python ?
+2. Where will I be using exceptional handling in my project?
+3. Nums =[2,3,4,5,7,8,9] find the missing element in the sequence of list ?
+4. MVT vs MVC?
+5. http methods?
+6. get vs filter?
+7. CSRF token how it works?
+8. Pydantic how it works?
+9. How do we handle authentication?
+10. Foreign key, difference b/w delete, truncate,drop?
+11. Having clause and where clause? 
+12. How will the data analysis team get the sensor data from the sensor team ?
+******************************************
+
+Company name� channelsoft [4 years]
+1.	What is unit testing?
+2.	What is data abstraction?
+3.	What is static variable and instance?
+4.	Write a example for data abstraction?
+5.	1,
+             1,2
+            1,2,3 pattern programming 
+6 what are the some  internal APIs you worked in your project?
+7  we have 2 tables employee and department empl table contains empl id emplname emplcontactdetails and department contains deptid and deptname retrive the empid belongs to department development write a sql query
+
+**************************************************
+Company Name: AIFA LABS : [ 3.5 YEARS]
+
+1.what is decorator?
+2. what is multitherding ,multiprocessing given example?
+3.what cache hit,cache miss?
+4. why use redis and celery in a project ?
+5.why I used streamlit in previous project?
+6. what does async mean in a project?
+7. write a function where string S is an input the function returns 1(True) if the string S is palindrom after removing at most 1 character from it other wise if return 0(false) sample input S-"cyc","xyacyx","mnanm","mnaynmx","ikweoewe"? 
+*********************************
+Company Name:  VISION IAS :[3.5 years]
+
+
+ 1.why we use decorators in login authentication?
+2. what is orm in Django?
+3. what is mvt architecture in Django?
+4. what is authentication and authorization? 
+5.what is relationship model in Django?
+6. what is jwt in Django?why we use jwt?
+7. f ind the 10th highest salary in the entire table?
+8. what is statelessness in Django?  
+9. Write a function where a string S is an input. The function returns 1 (true) if the string S is a palindrome after removing at most 1 character from it. Otherwise, it returns 0 (false).? 10. 10. Remove smallest and largest numbers array=[3,5,79,23,18,9,23,45,3,5,45,95] 
+11. design schema for real-time chat system with the following feature
+ a) one to one chat between two users
+ b) group chat everyone group chat can be disabled,can add other people in the admin/hostgroup
+ c) data-text,images(jpg/jpeg) and audio(m3)? 
+ You have 10 bags of coins. Each bag is supposed to contain 1-gram coins (original). However, one bag contains fake coins, each weighing 1.18 grams. You have a government-approved accurate weighing machine. What should be the total weight on the scale if you want to identify the fake bag in one single weighing?
+******************************************
+ ZETA GLOBAL SOLUTIONS:[3.5 YEARS]
+
+1. OOPs (Object-Oriented Programming) Principles?
+2. MVT architecture in Django?
+3. what is orm in Django?
+4. multithreadinf and multiprocessing?
+5. Multithreading,Multiprocessing in the Project?
+6. python function to count how many times a word is coming in a sentence? 
+7.sql query for finding avg salary greater than 18000? 
+8.csv file with multiple rows, some 100,000, like 1 lakh rows are there. Some of them have missing values in email and age columns. So now, how would you clean this data? So suppose I don't want, wherever these values are blank, basically where email is blank, email or age, I don't want that rows basically in the file. How would you do it, achieve it?
+ there are several functions running in an application, right. So now, you want to lock the execution time of the functions. So for each function, when it has started, when it completed, so that you want to execute, that you want to track basically the locks. So this one I want you to implement using decorators?
+ there are several functions running in an application, right. So now, you want to lock the execution time of the functions. So for each function, when it has started, when it completed, so that you want to execute, that you want to track basically the locks. So this one I want you to implement using decorators?
+
+*******************************************
+COMPANY NAME:EVOKE [3 YEARS]
+
+1. Explain in your project how you are implemented lag window system.?
+2. Write a code of given longest sub string  s = �abcabcbb�
+3. Create a NumPy array of shape (3,3) with numbers 1 to 9, and convert it into a Pandas Data Frame with column�names�A,�B,�C
+4. Explain about the data base related your project how did you implemented in that .?
+
+
+***********************************
+COMPANY NAME:MEDIAMINT [3 YEARS]
+
+1. how collect data from these sensors .?
+2.  what is role in your project.?
+3.  from django.db import models
+
+class User(models.Model):
+    username = models.CharField(max_length=150, unique=True)
+    email = models.EmailField(unique=True)
+    full_name = models.CharField(max_length=255, blank=True)
+    is_active = models.BooleanField(default=True)
+    date_joined = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        db_table = "user"
+        ordering = ["-date_joined"]
+
+    def __str__(self):
+        return self.username
+1.Create a User  2. Search a User 3. Update the User 4.delete the user
+      4 .  a=1 b=1 c=a   a is b  a ==c  c is a  c ==b
+      5 .  decorator should accept two parameters write python like human write words
+
+
+
+Company name:Trinet [3 years]
+ 
+1. What is decorator.?
+2. Diff list and tuple where did you use in real time.?
+3. Diff of with and open keywords in file handling.?
+4. What is models in Django.?
+5. What is views in Django.?
+6. How to change the models in add a new col and change a new col in db.?
+7. Diff of RestApis and graphql .?
+8. Diff b/w class method and static methods.?
+9. What is the use of @property.?
+10. Write a Python function to merge two dictionaries.
+If a key exists in both dictionaries, add (sum) their values.
+If a key exists in only one dictionary, include it in the result as it is.
+Return the merged dictionary.?
+11. What is microservices.?
+12. What is Docker.?
+13. What is GitHub and advantages of git.?
+14. What is CI/CD.?
+
+
+Company name:Hashedin [3 years] 	
+
+1. Diff of Django and Fastapi
+2. Explain about MVT Architecture in Django
+3. Diff of Django and Flask
+4. What is celary .?
+5. Diff sync and async.?
+6. How do you security for this rest apis.?
+7. Architecture of project and how did your data injection in that project.?
+8. How do you optimize the query performance.?
+9. Do you have any work experience of cloud.?
+10. Do you have any work experience of AI.?
+11.                      def max_profit(prices):
+ 			min_price =  float('inf')
+                                    	 max_profit = 0
+    			for price in prices:
+       				 if price < min_price:
+           					 min_price = price
+        				else:
+            					profit = price - min_price
+            					max_profit = max(max_profit,profit)
+   				 return max_profit
+prices = [7, 1, 5, 3, 6, 4]
+print(max_profit(prices))
+12.         Def maxsubarraysum(self,arr):
+                   	max_current = arr [0]
+                  	max_global = arr [0]
+               for I in range(1, len(arr)):
+                      max_current = max (arr[i],max_current + arr[i])
+                      max_global = max(max_global,max_current)
+               return max_global 
+
+**************************************
+Company Name : EY [ 3years]
+
+1. Diff fastapi and Django.?
+2. Why do you preferred Fastapi over with Django.?
+3. What is ASGI diff from WSGI.?
+4. What is the diff of Async def and normal def.?
+5. In fastapi how do you implemented jwt authentication.?
+6. How do you store secret passwords in Fastapi.?
+7. How do you handle the data in your project.?
+8. find the longest sub string abcdabcdeaabcdef.?
+9. Explain the keyword arguments.?
+10. What is decorators.?
+11. What is the purpose of yield keyword.?
+
+TECH AFFINITY GLOBAL: [4 YEARS]
+ 
+1.Libraries used in Python
+2.Oops concept available in Python 
+3.what are Decorator and generator 
+4.Singleton (design pattern) 
+5.Using which library you can generate Excel and CSV files 
+6.what are List vs tuple 
+7.what is Dictionary 
+8.what is GIL 
+9.Python program to print first non repeating character in the given input 
+10.Append and extend 
+11.Python program to reverse the given number
+12.Folder structure of django project 
+13.Commands you use daily in django project 
+14.Configurations available in settings .py
+15.Middlewares that you have used 
+16.What is csrf
+17.Rating in SQL 
+18.Have you used ORM in Django
+19.Put and patch 
+20.How about the security and all -Django
+21.Authentication and Authorization ( in terms of security)
+22.Write models for customer and sales 
+23.Can you creeate crud APIs for these��2 models (customer sales)
+24.SQL query  to find third highest marks in each department 
+25.Have you used Docker ?
+26.Have you deployed any application to AWS
+27.Any services you know in AWS
+28.Which operating system is used windows/Linux
+29.What about versioning tools used ? 
+30.GIT Commands used daily ?
+************************************************

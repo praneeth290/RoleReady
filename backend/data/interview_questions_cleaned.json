@@ -1,0 +1,3953 @@
+{
+  "questions": [
+    {
+      "question": "how do you receive raw data?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Apexon"
+    },
+    {
+      "question": "what are services used in AWS?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "What I worked on using Fast API?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "difference between fast API and Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "api"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "What are the services  used for deployment in azure?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Apexon"
+    },
+    {
+      "question": "In my project  how you developed on fast API and how will you deploy in AWS?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws",
+        "api"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "What is the first step in deploying a project from a GitHub repository?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Apexon"
+    },
+    {
+      "question": "how to skip certain files while deploying ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Apexon"
+    },
+    {
+      "question": "difference between git and git hub?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Apexon"
+    },
+    {
+      "question": "In git hub explain git hub actions?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Apexon"
+    },
+    {
+      "question": "what you know about Docker?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "docker"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "how to deploy using Docker?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "docker"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "what will Docker do in deployment?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "docker"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "decorators in python?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "swipe out first nonrepeating character in string",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Apexon"
+    },
+    {
+      "question": "what ae the major services used in AWS?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "What is an Exception handling and what are the blocks.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Apexon"
+    },
+    {
+      "question": "Reverse a string in Python without using built-in functions like [::-1].",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Create a function that counts the number of vowels in a given string.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Write a list comprehension to generate the squares of numbers 1 to 10.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Check if a number is prime using a loop.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Convert a list of integers",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Write a function to flatten a nested list (e.g., [1, [2, [3, 4]]] ? [1, 2, 3, 4]).",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Create a decorator to measure the execution time of any function.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Detect and return all duplicate elements in a list.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Parse JSON data from an API and export specific fields to Excel.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Parse JSON data from an API and export specific fields to Excel.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": What are Python decorators and how do they work?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Explain the concept of generators and how they differ from lists.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Develop a rule-based engine using Python for processing business logic.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Reverse a string in Python without using built-in functions like [::-1].",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Create a function that counts the number of vowels in a given string.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Write a list comprehension to generate the squares of numbers 1 to 10.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Check if a number is prime using a loop.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Convert a list of integers",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Write a function to flatten a nested list (e.g., [1, [2, [3, 4]]] ? [1, 2, 3, 4]).",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Detect and return all duplicate elements in a list.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Detect and return all duplicate elements in a list.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Parse JSON data from an API and export specific fields to Excel.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": What are Python decorators and how do they work.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Explain the concept of generators and how they differ from lists.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": ": Develop a rule-based engine using Python for processing business logic.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What are the steps to clean the data &what type of data I used .",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How we can found  Interesting Patterns in sensor data.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "rest"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Is there any distribution data in this absorption  data.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How did we detect outliers in the data.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How We Handled Missing Data.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Ways of Finding Missing Values.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "how will replace the missing column or missing value data and how we can handle it.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "shall we replace with mean median values.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Data Imputation Techniques.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Decorators in Python.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is GIL in python.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Dictionary vs Set.& Data Structure Used in dictionary and Set.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Generator vs Iterator.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is Dependency Injection.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What are http methods.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is a Web Socket.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "If I want to run background  tasks using fast API how will you do it.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is multithreading vs multiprocessing in python.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How will be the authentication implementation in fast API.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "app vs project in Django.",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What architecture we used in Django.",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "how we can access Django admin.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is the command to create a super user in Django.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What are Django Signals &signals types & Django Sessions.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What are Django Shortcuts & functions &how we will implement sessions.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "how a client system works in Django.",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is Middleware in Django & how to add middleware in Django.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Async techniques in Python and Fast API.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python",
+        "api"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is caching and caching techiques.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "INT and DECIMAL data types in MySQL.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "mysql"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is a Foreign Key.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "INNER joint, LEFT joint, and FULL joint,OUTER joint in SQL.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "DELETE, TRUNCATE, and DROP in SQL.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Pattern program: o/p should be in that pattern?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you apply SOLID principles in a Python-based data service?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you handle inheritance and  polymorphism in python ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Which design patterns do you use in python and in what scenarios ?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Which design pattern fits an SBI bank transaction system?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Is Singleton suitable for a bank transaction system yes /no ?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "If every account uses a single resource at a time, does that make it a Singleton?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "If one account is accessed by only one transaction at a time, which pattern is it?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "If ATM, credit card, and transaction services use one shared resource, which pattern is it?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you design a scalable backend service in Python? Example : bank application?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is Agile and scrum in my project ad I used it in my project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you use Jira on a day-to-day basis?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What tools do you use in your day-to-day work?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is asynchronous programming in Python and when do you use it?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you identify that a problem should be solved using async in Python?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "difference between synchronous, asynchronous, threading, and multiprocessing in Python?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "Which frameworks  do you use for connecting  API calls?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How would you implement a simple bank transaction using (CRUD operation) in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do Python data structures impact performance?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you write robust and maintainable code in Python?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you use PEP 8 in Python?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is pylint and how do you use it?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What are Git branching strategies?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "What is a Pull Request workflow?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you resolve merge conflicts in Git?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "How do you use pytest for unit testing in Python?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "O3 TECH"
+    },
+    {
+      "question": "suposse we have an employee table there is salary column I want to find out third highest        column  from employee table without using functions.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "suppose we have a query that query  performing very slowly then how we can optimize that one.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "Difference between UNION vs UNION ALL.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "Difference between ETL vs ELT.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "If we have a large CSV file and don\u2019t want the system to crash, how do we handle it using Pandas?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "How do you handle API rate limits when fetching data from a REST API?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "rest",
+        "api"
+      ],
+      "source": "HCL"
+    },
+    {
+      "question": "which library we will use for s3 bucket in python when we  want to store local file in s3 bucket?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "HCL"
+    },
+    {
+      "question": "list = [23,56,78,54,67] reverse the list without using built in functions ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "logs = [",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "what is shallow copy , deep copy?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "what is inner object means ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "what is decorator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "HCL"
+    },
+    {
+      "question": "using python function reverse a number without using string'?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "HCL"
+    },
+    {
+      "question": "(0,2,2, 1, 0)?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "means players lost the match",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "means players won",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "means players yet to play the match",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "HCL"
+    },
+    {
+      "question": "Difference between array and list?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "Difference between list and tuple?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What is an Iterator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What is decorator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What is generator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What is self ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What is inheritance?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "Difference authentication and authorization?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What architecture does Django follows?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "Explain MVT architecture?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What is serializer?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What is deserializer?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "Difference between jwt and oauth?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "Any two built in-function in string?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "Any two in built function on list?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "Find the longest word in given string?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "INNOVA SOLUTIONS"
+    },
+    {
+      "question": "What is our project and explain?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "What is your role in your project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "What is previous project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "What is your current project and what you have do in this project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is authentication?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "difference between class and function in python",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "Different types of attributes in class",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "types of methods",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is polymoriphm",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is different between method overloading and method overriding",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is middleware?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "how can you create a custom middleware",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "how can you handle the file uploads in Django",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "how you implement the authentication and permission in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is different between select_related and prefetch _related?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is signals?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is different between serializer and model serializer?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what are viewsets and router in Drf",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "What is genericapi views?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what are authentication methods support in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "how can Custom permissions in DRF?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is  Throttling?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "how it works pagination?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what are nested serializers and how to handle relationship between models?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is difference between make migration and migrate?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "what is caching mechanism?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "use of query sets in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "find longest continued sub string aabcd index of l=[\"abc\",\"abd\",\"ac\",\"abcd\",\"aabcd\",\"bc\",\"aab\"]",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "we have two model classes one is employee and deparment with one for primary relation and foreign for dept and write a orm query to find department wise employees list",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Modernizeship"
+    },
+    {
+      "question": "most of your work is selected in Django. So what is an ORM?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Nuacem"
+    },
+    {
+      "question": "when you can execute Raskirk or is what is the point in using ORM?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Nuacem"
+    },
+    {
+      "question": "when you develop a group, you will be doing skill command. That's a basic skill command. So like our operations, the platform for our operations. And why do you go with Django ORM when you can directly execute the skill statement?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Nuacem"
+    },
+    {
+      "question": "So what complex queries did you execute using ORM?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Nuacem"
+    },
+    {
+      "question": "Can you strike with the data example?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Nuacem"
+    },
+    {
+      "question": "why are you going with Django ORM? That you cannot directly execute the skill statement?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Nuacem"
+    },
+    {
+      "question": "What is template?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Nuacem"
+    },
+    {
+      "question": "What is MVT architecture?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Nuacem"
+    },
+    {
+      "question": "In your resume, so under the Optum solutions, the section of respond code is, there is a last line word, not CSV files by trying to get input from postgreSQL database. What is that can explain? What? Once looking to your resume, what is it, explain the last line? Well done CSV files, trying to get input from postgre SQL database. Okay. Can you explain the font?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "postgresql"
+      ],
+      "source": "Nuacem"
+    },
+    {
+      "question": "So you also mentioned that you have worked experience in DevOps to select Jenkins. So can you explain? You mentioned it in your resume, right?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Nuacem"
+    },
+    {
+      "question": "Different between tuple and dictionary?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Asendion"
+    },
+    {
+      "question": "How do you remove an item from set?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Asendion"
+    },
+    {
+      "question": "What is lambda?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Asendion"
+    },
+    {
+      "question": "What is use case in lambda?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Asendion"
+    },
+    {
+      "question": "How to read excel file in python?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Asendion"
+    },
+    {
+      "question": "In that I have one row you have to insert into database and read the file read the date steps to be consider?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Asendion"
+    },
+    {
+      "question": "What is gil?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Asendion"
+    },
+    {
+      "question": "Given a string s , find a length of the longest substring without repeating characters give simple python code?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Asendion"
+    },
+    {
+      "question": "What is virtual environment?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "3 or 4 developers working how you are not ensure developers not interacting",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "multithreading vs multiprocessing",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "I have file huge volume of data with millions of data. process this file or read this file which kind",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "df (Data frames) vs pandas",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "datatypes of df",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "list vs dict   and how to do manipulation",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "read data from external Api",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "how to establish connection external Api an system",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Table A has 5 records with id's 1,2,3,4,5 and table B has 3                    records   with id's 1,2,3. How will you extract only 4,5 id records from table A and null's from table B ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How are you using OpenCV in your project ?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Is your project still in development phase or PUC phase ?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Are you using microservice architecture in your project and   what are micro services you are using in your project ?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How are evaluating whether the tensor image quality is good or",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How are you using tensorflow in your project ?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What does DICOM means ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How the images from the PACS server reaches our system and           how the communication happens between them ?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How to prevent non-ASCII values from entering the database ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What are the AWS services you are using in your project and for what purpose ?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What is the AWS cluster size ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Difference between where and having clause ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What are self join and right join ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What is the difference between primary key and unique key ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Explain about decorators and its usage ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What are data structures in python, explain ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Difference between append and extend methods ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Have you created any endpoints in fast API ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Do you have experience working with ETL ?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How do you upload huge numbers records to the database ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What is pre-processing and what are the pre-processing steps you do ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Create a class with 2 methods one method to load the dataframe that takes dictionary object as an argument and second one should get the image path as an argument and load the image in that path.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Imagine you have been provided with non integer indexes, how will slice the dataframe with non integer values ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What are the AWS services used in your project ?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Personal achievements",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Challenging work done professionally",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Consider you need to undo and redo feature in your application how do you do it",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How do you migrate the database in case there are any major changes in database",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What is middleware depthhhhh",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Middleware for authentication or authorisation and why authorisation in middleware",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What is authorisation",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Difference between SQL and noSql databases",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How do you solve SQL ingestion",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What is SSO and how can we implement",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "How can we authenticate if not using SSO",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "Where we will store the API keys and jwt tokens",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What is difference between API key based access and jwt based access to access the API end points",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "what is mutable vs immutable?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "write a decorator code?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Deloitte"
+    },
+    {
+      "question": "what is the time complexity",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Deloitte"
+    },
+    {
+      "question": "What is key principles of rest framework on Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "rest"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "How do you handle user authentication in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "python code for csv file, filter those status column is active, check the columns status is active or not, if active continue to new columns, by using pandas or any python packages provide script",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "where u to design a data model for ecommerce platform with customers., ordres, and product the table structure and relation",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "python code to generate fibonacci series:",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "python code to generate fibonacci series with same logic using recursive",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "In python find string is palindrome for multiple solutions",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "What are restful api?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "rest",
+        "api"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "What is microservices?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "microservices"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "What is advantages and disadvantages using microservices",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "microservices"
+      ],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "We are trying to build e-commerce plateform check flipcark or amazon service",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "NINELEAPS"
+    },
+    {
+      "question": "What is decorator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "IBM"
+    },
+    {
+      "question": "What is generator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "IBM"
+    },
+    {
+      "question": "What is monkey patching?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "IBM"
+    },
+    {
+      "question": "Difference between list& tuple?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "IBM"
+    },
+    {
+      "question": "Difference b/w shallow copy and deep copy?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "IBM"
+    },
+    {
+      "question": "How to find which is shallow copy?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "IBM"
+    },
+    {
+      "question": "What is signal?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "IBM"
+    },
+    {
+      "question": "What is  middleware?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "IBM"
+    },
+    {
+      "question": "Which type of middleware you use ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "IBM"
+    },
+    {
+      "question": "Convert number into roman number?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "IBM"
+    },
+    {
+      "question": "Difference between multi threading and multiprocessing",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Indium"
+    },
+    {
+      "question": "What is decorators and example of decorator and when we use django application?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "python"
+      ],
+      "source": "Indium"
+    },
+    {
+      "question": "What are generators and iterators and when we use generators and iterators",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Indium"
+    },
+    {
+      "question": "What is metaclass",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Indium"
+    },
+    {
+      "question": "Your python code which is in production is displaying a memory error so what all by to be the possible reasons and how you could you acknowledge and crt it what are the possible reason of memory error in python",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Indium"
+    },
+    {
+      "question": "Explain how does memory works garbage collection",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Indium"
+    },
+    {
+      "question": "Difference between asynchronous synchronous programming",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Indium"
+    },
+    {
+      "question": "What is the model view controller mvc pattern in django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Indium"
+    },
+    {
+      "question": "What are middlewaren in django could plz explain types of middlewares?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Indium"
+    },
+    {
+      "question": "Write a Django view to handle both GET and POST requests for a contact form",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "Indium"
+    },
+    {
+      "question": "Write a SQL query to find the top 5 customers based on their total spending, including their name and total amount spent. (Assume Customers and Orders tables).",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Indium"
+    },
+    {
+      "question": "Difference between list and dictionary",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Why immutable?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Difference between dictionary and set",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Empty curly braces is a dictionary?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Now name is there and age is there ? salary does not exist .now you fetch the salary key. If it is there, it should need to fetech. If it is not there, right, so you need to create in that particular dictionary without showing any error?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What are the methods in dictionary?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Setdefault in dict?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is string?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Write a code using string take any string s=\u201dVijitha\u201d make this into a  ascending order And without using built- in methods?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Without swapping we can do that?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is decorators?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "I want to create normal method as decorotor?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What are function arguments",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is lambda functions and write simple code using lambda?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is map?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Difference between map and filter?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Difference between static method and class method?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "I want write class method , static mthod and reference variable?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is mvt?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Difference between mvc and mvt?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Difference between selected_related and prefetch_related?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "We have table orm query when data is there value is there if its not I want create one query?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Status code in drf?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is 301 ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is the request and response life cycle when the user click from front end to back end cycle?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is guvicorn?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "What is middleware?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "How to create custom middleware?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "How do you handle authentication from middleware?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "How many authentication in drf?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Why we use csrf?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "How to create custom middleware?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Evoke Technologies"
+    },
+    {
+      "question": "Difference between django and fastapi?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "api"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "What is SQLalchemy?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "What is celery?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "What is Django middleware?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "What is CAP theorem?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Your Applications consuming high CPU. What steps will you take to reduce it?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Two threads  need to update the same way? How will you prevent data issues in this system?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "I ask to do python reduce function to run every day at 10am, how will you do that?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "How do you secure to store your passwords?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "You need to call an external API but fails sometimes, what will you do at that situations?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "User inputs in Django with API how will you do that?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "api"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "You set there is asynchronous? So how should you design it?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "How do you compare two compare two json files and find the difference?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "So your Code takes too long to run a loop. How will you optimitize it? What steps will you take to optimize it?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "The python function felling  ramdomly for a novel I want to debug it how will you do that?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "How to create the python module? How did you create the imported function?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "What you have faced in backend?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Advance functionalities in developer?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Middleware?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Migrate command in django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Routing in django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Types of routing?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Magic methods?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Oops vs procedural programming language?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Django orm?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Types of database?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Database engine?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Indexing?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Ec2 and s3 usage in AWS?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Signed vs unsigned urls?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Cookies types?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Use of views?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Stored procedures?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Primary vs unique key?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Libraries in python?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "Git fetch and git pull?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "CLOUD RAPTOR"
+    },
+    {
+      "question": "What is generator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Accenture"
+    },
+    {
+      "question": "What is decorator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Accenture"
+    },
+    {
+      "question": "Given  the .csv file students.csv with this content",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Give this json",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Data Processing Pipeline Optimization",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Scenario: Real-Time Financial Transactions Processing",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Your company processes real-time financial transactions from various banks and needs to store only valid transactions efficiently.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "You receive data in batches from multiple sources in the following format:",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Example Input: 6- transactions = [ 7 {\"id\": 101, \"amount\": 250, \"currency\": \"USD\", \"status\": \"valid\"}, K 8 9 10 11 {\"id\": 102, \"amount\": -50, \"currency\": \"EUR\", \"status\": \"invalid\"}, {\"id\": 103, \"amount\": 100, \"currency\": \"USD\", \"status\": \"valid\"}, {\"id\": 104, \"amount\": 500, \"currency\": \"USD\", \"status\": \"valid\"}, {\"id\": 105, \"amount\": 10, \"currency\": \"GBP\", \"status\": \"invalid\"}, C 12 ] 13- Task:",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "You need to implement a scalable solution that does the following: C",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Filters out invalid transactions (status != 'valid').",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Aggregates total transaction amount per currency. C",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Handles large-scale real-time transactions efficiently.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Optimizes memory usage when processing millions of transactions.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "If you received 10 million recordsYou have received 10 million in a transaction per minute, okay? So what is that one thing that first breaks in this code?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Cause high GC (garbage collection) overhead explain",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "what is theother issues than GC",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "use back process and singlr process in my code",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "how can we parallelize this code with saftery",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "give precize answer for this code explain no code needed",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "def find_duplicates(nums):",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "explain the time and space complexity",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "def find_duplicates(nums):",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "explain the time and space complexity",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "explain the key 3 stpes and change in data structures",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "using sorting without usning set",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "what is the time complexity",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "which one is better",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "problem state, but in a different way. You like, right? Because he has that much experience and vast knowledge able to do what to do and how to do. And when it comes to your level of experience you might be having some knowledge. But you must also do some design. You must have learned about designers.",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "Wha t are all the compnents innvolved in designing shortend url Give system design explaination with python as expmple as i am a 3 yeards exp eng addressing 10 Million userss",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Accenture"
+    },
+    {
+      "question": "per day 100 millions handle in that case per sec how",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "size of big url and size of smallest url",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "how long to take store url",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "give system design architecture needed lkke min ram and cloud",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Accenture"
+    },
+    {
+      "question": "what is list, tuple, set and dictionary",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "TCS"
+    },
+    {
+      "question": "deep copy and shallow copy",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "TCS"
+    },
+    {
+      "question": "generator . iterator and decorator",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "TCS"
+    },
+    {
+      "question": "write the code to print current date and time using python",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "TCS"
+    },
+    {
+      "question": "want to read a large file line by line",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "TCS"
+    },
+    {
+      "question": "first create a dataframe, read an excel file and extract data from that file and then merge 2 excel files",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "TCS"
+    },
+    {
+      "question": "can you tell how django works in current project",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "TCS"
+    },
+    {
+      "question": "flask vs django",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "flask"
+      ],
+      "source": "TCS"
+    },
+    {
+      "question": "django project directory structure",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "TCS"
+    },
+    {
+      "question": "models.py purpose",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "TCS"
+    },
+    {
+      "question": "how can i display database data in UI",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "TCS"
+    },
+    {
+      "question": "how can I connect postgresql with python",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python",
+        "postgresql"
+      ],
+      "source": "TCS"
+    },
+    {
+      "question": "Given a list of integers:",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "Validate IPv4 Address",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "two  table prod and warehouse table",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "Models using orm?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "What is request response cycle in python ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "Helix beat"
+    },
+    {
+      "question": "Where will I be using exceptional handling in my project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "Nums =[2,3,4,5,7,8,9] find the missing element in the sequence of list ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "MVT vs MVC?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "http methods?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "get vs filter?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "CSRF token how it works?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "Pydantic how it works?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "How do we handle authentication?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "Foreign key, difference b/w delete, truncate,drop?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "Having clause and where clause?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "How will the data analysis team get the sensor data from the sensor team ?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "What is unit testing?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "What is data abstraction?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "What is static variable and instance?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "Write a example for data abstraction?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": ",2,3 pattern programming",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "what are the some  internal APIs you worked in your project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "Helix beat"
+    },
+    {
+      "question": "we have 2 tables employee and department empl table contains empl id emplname emplcontactdetails and department contains deptid and deptname retrive the empid belongs to department development write a sql query",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "Helix beat"
+    },
+    {
+      "question": "what is decorator?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "AIFA LABS :"
+    },
+    {
+      "question": "what is multitherding ,multiprocessing given example?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "AIFA LABS :"
+    },
+    {
+      "question": "what cache hit,cache miss?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "AIFA LABS :"
+    },
+    {
+      "question": "why use redis and celery in a project ?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "AIFA LABS :"
+    },
+    {
+      "question": "why I used streamlit in previous project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "AIFA LABS :"
+    },
+    {
+      "question": "what does async mean in a project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "AIFA LABS :"
+    },
+    {
+      "question": "write a function where string S is an input the function returns 1(True) if the string S is palindrom after removing at most 1 character from it other wise if return 0(false) sample input S-\"cyc\",\"xyacyx\",\"mnanm\",\"mnaynmx\",\"ikweoewe\"?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "AIFA LABS :"
+    },
+    {
+      "question": "why we use decorators in login authentication?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is orm in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is mvt architecture in Django?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is authentication and authorization?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is relationship model in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is jwt in Django?why we use jwt?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "f ind the 10th highest salary in the entire table?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is statelessness in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Write a function where a string S is an input. The function returns 1 (true) if the string S is a palindrome after removing at most 1 character from it. Otherwise, it returns 0 (false).? 10. 10. Remove smallest and largest numbers array=[3,5,79,23,18,9,23,45,3,5,45,95]",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "design schema for real-time chat system with the following feature",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "c) data-text,images(jpg/jpeg) and audio(m3)?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "You have 10 bags of coins. Each bag is supposed to contain 1-gram coins (original). However, one bag contains fake coins, each weighing 1.18 grams. You have a government-approved accurate weighing machine. What should be the total weight on the scale if you want to identify the fake bag in one single weighing?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "OOPs (Object-Oriented Programming) Principles?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "MVT architecture in Django?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is orm in Django?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "multithreadinf and multiprocessing?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Multithreading,Multiprocessing in the Project?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "python function to count how many times a word is coming in a sentence?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "sql query for finding avg salary greater than 18000?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "csv file with multiple rows, some 100,000, like 1 lakh rows are there. Some of them have missing values in email and age columns. So now, how would you clean this data? So suppose I don't want, wherever these values are blank, basically where email is blank, email or age, I don't want that rows basically in the file. How would you do it, achieve it?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "there are several functions running in an application, right. So now, you want to lock the execution time of the functions. So for each function, when it has started, when it completed, so that you want to execute, that you want to track basically the locks. So this one I want you to implement using decorators?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "there are several functions running in an application, right. So now, you want to lock the execution time of the functions. So for each function, when it has started, when it completed, so that you want to execute, that you want to track basically the locks. So this one I want you to implement using decorators?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Explain in your project how you are implemented lag window system.?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Write a code of given longest sub string  s = \u201cabcabcbb\u201d",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Create a NumPy array of shape (3,3) with numbers 1 to 9, and convert it into a Pandas Data Frame with column\u00a0names\u00a0A,\u00a0B,\u00a0C",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Explain about the data base related your project how did you implemented in that .?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "how collect data from these sensors .?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is role in your project.?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "from django.db import models",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Create a User  2. Search a User 3. Update the User 4.delete the user",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "a=1 b=1 c=a   a is b  a ==c  c is a  c ==b",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "decorator should accept two parameters write python like human write words",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is decorator.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Diff list and tuple where did you use in real time.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Diff of with and open keywords in file handling.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is models in Django.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is views in Django.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "How to change the models in add a new col and change a new col in db.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Diff of RestApis and graphql .?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "rest",
+        "api"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Diff b/w class method and static methods.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is the use of @property.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Write a Python function to merge two dictionaries.",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Return the merged dictionary.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is microservices.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "microservices"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is Docker.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "docker"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is GitHub and advantages of git.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is CI/CD.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Diff of Django and Fastapi",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "api"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Explain about MVT Architecture in Django",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Diff of Django and Flask",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "flask"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is celary .?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Diff sync and async.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "How do you security for this rest apis.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "rest",
+        "api"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Architecture of project and how did your data injection in that project.?",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "How do you optimize the query performance.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Do you have any work experience of cloud.?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Do you have any work experience of AI.?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "def max_profit(prices):",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Def maxsubarraysum(self,arr):",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Diff fastapi and Django.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "api"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Why do you preferred Fastapi over with Django.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django",
+        "api"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is ASGI diff from WSGI.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is the diff of Async def and normal def.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "In fastapi how do you implemented jwt authentication.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "How do you store secret passwords in Fastapi.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "How do you handle the data in your project.?",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "find the longest sub string abcdabcdeaabcdef.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Explain the keyword arguments.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is decorators.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is the purpose of yield keyword.?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Libraries used in Python",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Oops concept available in Python",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what are Decorator and generator",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Singleton (design pattern)",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Using which library you can generate Excel and CSV files",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what are List vs tuple",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is Dictionary",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "what is GIL",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Python program to print first non repeating character in the given input",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Append and extend",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Python program to reverse the given number",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "python"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Folder structure of django project",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Commands you use daily in django project",
+      "domain": "behavioral",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Configurations available in settings .py",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Middlewares that you have used",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What is csrf",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Rating in SQL",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Have you used ORM in Django",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Put and patch",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "How about the security and all -Django",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "django"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Authentication and Authorization ( in terms of security)",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Write\u00a0\u00a0models for customer and sales",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Can you creeate crud APIs for these\u00a0\u00a02 models (customer sales)",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "api"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "SQL query  to find third highest marks in each department",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Have you used Docker ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "docker"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Have you deployed any application to AWS",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Any services you know in AWS",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [
+        "aws"
+      ],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "Which operating system is used windows/Linux",
+      "domain": "system_design",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "What about versioning tools used ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    },
+    {
+      "question": "GIT Commands used daily ?",
+      "domain": "backend",
+      "experience_level": "mid",
+      "tech_tags": [],
+      "source": "VISION IAS :"
+    }
+  ]
+}

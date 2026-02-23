@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ignitz Solutions - RoleReady</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0f172a, #1e293b);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        header span {
+            color: #38bdf8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        textarea {
+            width: 100%;
+            height: 150px;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            resize: vertical;
+            font-size: 14px;
+        }
+
+        select, button {
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        .result-box {
+            margin-top: 30px;
+        }
+
+        .result-type {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .question-card {
+            background: #f8fafc;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            border-left: 5px solid #2563eb;
+        }
+
+        .meta {
+            font-size: 12px;
+            color: gray;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🔥 <span>Ignitz Solutions</span> - RoleReady AI</h1>
+</header>
+
+<div class="container">
+    <h2>Interview Question Generator</h2>
+
+    <textarea id="jd" placeholder="Paste Job Description here..."></textarea>
+
+    <br>
+
+    <select id="experience">
+        <option value="junior">Junior</option>
+        <option value="mid" selected>Mid</option>
+        <option value="senior">Senior</option>
+    </select>
+
+    <button onclick="searchQuestions()">Search</button>
+
+    <div class="result-box" id="results"></div>
+</div>
+
+<script>
+async function searchQuestions() {
+    const jd = document.getElementById("jd").value;
+    const experience = document.getElementById("experience").value;
+    const resultDiv = document.getElementById("results");
+
+    resultDiv.innerHTML = "Loading...";
+
+    try {
+        const response = await fetch("http://127.0.0.1:8000/search", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                job_description: jd,
+                experience_level: experience
+            })
+        });
+
+        const data = await response.json();
+
+        resultDiv.innerHTML = "";
+
+        const typeLabel = document.createElement("div");
+        typeLabel.className = "result-type";
+        typeLabel.innerText = "Result Type: " + data.type.toUpperCase();
+        resultDiv.appendChild(typeLabel);
+
+        data.results.forEach(item => {
+            const card = document.createElement("div");
+            card.className = "question-card";
+
+            card.innerHTML = `
+                <div><strong>${item.question}</strong></div>
+                <div class="meta">
+                    Domain: ${item.domain || "N/A"} |
+                    Source: ${item.source || "Generated"} |
+                    Score: ${item.score ? item.score.toFixed(2) : "N/A"}
+                </div>
+            `;
+
+            resultDiv.appendChild(card);
+        });
+
+    } catch (error) {
+        resultDiv.innerHTML = "error connecting to backend.";
+    }
+}
+</script>
+
+</body>
+</html>
